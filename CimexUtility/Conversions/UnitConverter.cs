@@ -12,7 +12,7 @@ namespace CimexUtility.Conversions
 		}
 
 		/// <summary>
-		/// Calculates someones age today based on their birthday.
+		/// Calculates someone's age today based on their birthday.
 		/// </summary>
 		/// <param name="birthDate"></param>
 		/// <returns></returns>

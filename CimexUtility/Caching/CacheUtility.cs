@@ -46,7 +46,7 @@ namespace CimexUtility.Caching
 		}
 
 		/// <summary>
-		/// Clears the cache in from the injected HttpContext
+		/// Clears the cache from the injected HttpContext
 		/// </summary>
 		public static void ClearCache(this Cache input)
 		{

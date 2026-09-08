@@ -7,7 +7,7 @@ namespace CimexUtility.Debugging
 	public static class ObjectDebugWriter
 	{
 		/// <summary>
-		/// Cycles through an objects properties and prints out their values to the console.
+		/// Cycles through an object's properties and prints out their values to the console.
 		/// </summary>
 		public static void PrintObjectProperties(this object input)
 		{

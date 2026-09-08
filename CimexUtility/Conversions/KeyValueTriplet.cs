@@ -74,13 +74,13 @@ namespace CimexUtility.Conversions
 
 		#region constructor
 		/// <summary>
-		/// Inititalizes a new instance of the <see cref="KeyValueTriplet{TKey, TNumericKey, TValue}"/>
+		/// Initializes a new instance of the <see cref="KeyValueTriplet{TKey, TNumericKey, TValue}"/>
 		/// structure with the specified key, numeric key, and value.
 		/// </summary>
 		/// <param name="key">The object defined in each key/numeric key/value triplet.</param>
 		/// <param name="numericKey">The numeric representation of each <paramref name="key"/> 
 		/// defined in each key/numeric key/value triplet.</param>
-		/// <param name="value">The definition associate with <paramref name="key"/>.</param>
+		/// <param name="value">The definition associated with <paramref name="key"/>.</param>
 		public KeyValueTriplet(TKey key, TValue numericKey, TDescription value)
 		{
 			this.key = key;
